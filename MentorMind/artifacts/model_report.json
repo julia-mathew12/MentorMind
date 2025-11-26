@@ -1,0 +1,70 @@
+{
+  "regression_metrics": {
+    "LinearRegression": {
+      "MAE": 2.46726236785051,
+      "RMSE": 2.9578254151579753,
+      "R2": 0.8606344015879716
+    },
+    "DecisionTreeRegressor": {
+      "MAE": 3.6825,
+      "RMSE": 4.496470838335327,
+      "R2": 0.6779271816667038
+    },
+    "RandomForestRegressor": {
+      "MAE": 2.601475,
+      "RMSE": 3.2598812286646273,
+      "R2": 0.8307167198456721
+    },
+    "KNNRegressor": {
+      "MAE": 4.578500000000001,
+      "RMSE": 5.669935625736858,
+      "R2": 0.4878858597476081
+    },
+    "XGBRegressor": {
+      "MAE": 2.9877415657043453,
+      "RMSE": 3.4591325787677083,
+      "R2": 0.8093903312843544
+    }
+  },
+  "classification_metrics": {
+    "LogisticRegression": {
+      "Accuracy": 0.95,
+      "Precision": 0.9,
+      "Recall": 1.0,
+      "F1": 0.9473684210526315
+    },
+    "DecisionTreeClassifier": {
+      "Accuracy": 0.825,
+      "Precision": 0.8235294117647058,
+      "Recall": 0.7777777777777778,
+      "F1": 0.8
+    },
+    "RandomForestClassifier": {
+      "Accuracy": 0.975,
+      "Precision": 0.9473684210526315,
+      "Recall": 1.0,
+      "F1": 0.972972972972973
+    },
+    "KNNClassifier": {
+      "Accuracy": 0.7,
+      "Precision": 0.75,
+      "Recall": 0.5,
+      "F1": 0.6
+    },
+    "XGBClassifier": {
+      "Accuracy": 0.95,
+      "Precision": 0.9444444444444444,
+      "Recall": 0.9444444444444444,
+      "F1": 0.9444444444444444
+    }
+  },
+  "best_regressor": "LinearRegression",
+  "best_classifier": "RandomForestClassifier",
+  "pass_threshold": 35.0,
+  "features": [
+    "hours_studied",
+    "sleep_hours",
+    "attendance_percent",
+    "previous_scores"
+  ]
+}

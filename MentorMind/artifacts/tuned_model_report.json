@@ -1,0 +1,14 @@
+{
+  "classification": {
+    "best_model": "RandomForestClassifier",
+    "best_params": {
+      "max_depth": 5,
+      "min_samples_split": 5,
+      "n_estimators": 50
+    },
+    "Accuracy": 0.975,
+    "Precision": 0.9473684210526315,
+    "Recall": 1.0,
+    "F1": 0.972972972972973
+  }
+}

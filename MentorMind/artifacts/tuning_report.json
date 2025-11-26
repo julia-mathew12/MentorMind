@@ -1,0 +1,6 @@
+{
+  "best_regressor": "RandomForestRegressor",
+  "best_classifier": "RandomForestClassifier",
+  "best_regressor_mse": 10.636068128575046,
+  "best_classifier_accuracy": 0.975
+}
